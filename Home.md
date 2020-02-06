@@ -8,6 +8,6 @@ https://s-production.cir.io/TKXydC
 
 # テスト
 
-https://s-origin.cir.io/TKXydC
+https://s-origin.cir.io/yfvb58
 
-https://s-production.cir.io/TKXydC
+https://s-production.cir.io/yfvb58
