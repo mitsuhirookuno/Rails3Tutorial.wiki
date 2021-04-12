@@ -2,6 +2,8 @@ Welcome to the Rails3Tutorial wiki!
 
 # テスト
 
+https://c2.cir.io/1hMpgx
+
 https://c2.cir.io/BgG1eh
 
 # テスト
